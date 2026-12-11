@@ -866,6 +866,7 @@ for _g in \
     mcpstampcheck \
     mcpstdiolinecapcheck \
     mcpstrictschemacheck \
+    mcptokencheck \
     mcptoolprunecheck \
     mcptoolsubsetcheck \
     mcptranchecheck \
